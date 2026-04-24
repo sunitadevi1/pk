@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Happy Birthday Prity! 🎉</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(-45deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3, #54a0ff);
+            background-size: 600% 600%;
+            animation: gradientBG 20s ease infinite;
+            min-height: 100vh;
+            padding: 20px 0;
+            overflow-x: hidden;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            25% { background-position: 100% 50%; }
+            50% { background-position: 100% 100%; }
+            75% { background-position: 0% 100%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            gap: 3rem;
+            align-items: flex-start;
+            padding: 20px;
+        }
+        
+        /* LEFT SIDE - Birthday Content */
+        .left-side {
+            flex: 2;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 3rem 2.5rem;
+            border-radius: 30px;
+            box-shadow: 0 25px 70px rgba(0,0,0,0.3);
+            backdrop-filter: blur(15px);
+            animation: slideInLeft 1.5s ease-out;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        
+        @keyframes slideInLeft {
+            0% { transform: translateX(-100px); opacity: 0; }
+            100% { transform: translateX(0); opacity: 1; }
+        }
+        
+        .cake {
+            font-size: 8rem;
+            margin: 20px 0;
+            animation: cakeFloat 3s ease-in-out infinite;
+        }
+        
+        @keyframes cakeFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(5deg); }
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4.5rem;
+            background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 25px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.1);
+            animation: textGlow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes textGlow {
+            from { filter: drop-shadow(0 0 10px #ff6b6b); }
+            to { filter: drop-shadow(0 0 25px #feca57); }
+        }
+        
+        .sister-message {
+            font-size: 1.3rem;
+            color: #333;
+            line-height: 1.8;
+            margin: 25px 0;
+            font-weight: 400;
+            text-align: justify;
+        }
+        
+        .highlight {
+            background: linear-gradient(45deg, #ff9ff3, #feca57, #54a0ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .btn {
+            background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+            color: white;
+            border: none;
+            padding: 18px 35px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 15px 10px;
+            font-weight: 600;
+            transition: all 0.4s ease;
+            box-shadow: 0 12px 35px rgba(255, 107, 107, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn:hover::before {
+            left: 100%;
+        }
+        
+        .btn:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(255, 107, 107, 0.6);
+        }
+        
+        /* RIGHT SIDE - BIG Profile Circle */
+        .right-side {
+            flex: 1;
+            text-align: center;
+            animation: slideInRight 1.5s ease-out 0.3s both;
+        }
+        
+        @keyframes slideInRight {
+            0% { transform: translateX(100px); opacity: 0; }
+            100% { transform: translateX(0); opacity: 1; }
+        }
+        
+        .profile-circle {
+            width: 380px;
+            height: 380px;
+            border-radius: 50%;
+            border: 12px solid transparent;
+            background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3) padding-box,
+                        linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3) border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 30px 100px rgba(0,0,0,0.4);
+            animation: circlePulse 3s ease-in-out infinite;
+            transition: transform 0.3s ease;
+        }
+        
+        @keyframes circlePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+        
+        .profile-circle:hover {
+            transform: scale(1.08) rotate(3deg);
+        }
+        
+        .profile-img {
+            width: 320px !important;
+            height: 320px !important;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 8px solid rgba(255,255,255,0.95);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+        }
+        
+        .profile-name {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8rem;
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+            margin-top: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        /* HEARTS */
+        .heart {
+            position: fixed;
+            font-size: 2rem;
+            animation: heartFloat 6s linear infinite;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        @keyframes heartFloat {
+            0% {
+                transform: translateY(100vh) translateX(0) rotate(0deg) scale(0);
+                opacity: 0;
+            }
+            10% { transform: scale(1); opacity: 1; }
+            90% {
+                transform: translateY(-150px) translateX(var(--random-x)) rotate(720deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-200px) translateX(var(--random-x)) rotate(720deg) scale(0);
+                opacity: 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            
+            .left-side {
+                margin: 0 10px;
+                padding: 2rem;
+            }
+            
+            h1 {
+                font-size: 3.2rem;
+            }
+            
+            .profile-circle {
+                width: 300px;
+                height: 300px;
+            }
+            
+            .profile-img {
+                width: 250px !important;
+                height: 250px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <!-- LEFT SIDE - Birthday Message -->
+        <div class="left-side">
+            <div class="cake">🎂🎂✨</div>
+            <h1>Happy Birthday<br><span class="highlight">Prity!</span> 🎉</h1>
+            
+            <div class="sister-message">
+                <div style="font-size: 1.4rem; font-weight: 600; margin-bottom: 15px; color: #ff6b6b;">
+                    💌 Meri Pyari Chhoti Behen ke liye Special Message 💌
+                </div>
+                
+                Meri pyaari <span class="highlight">Prity</span>,<br><br>
+                
+                🎂 Aaj tera birthday hai aur main bahut khush hu!<br>
+                Tu meri life ka sabse <span class="highlight">cute aur special part</span> hai 😊<br><br>
+                
+                💖 Teri hasi meri sabse badi khushi hai,<br>
+                aur tu hamesha aise hi muskurati rahe 🌈<br><br>
+                
+                🛡️ Chahe tu mujhse chhoti hai,<br>
+                par tu meri <span class="highlight">strength bhi hai</span> 💪<br><br>
+                
+                🤍 Main hamesha tere saath hu,<br>
+                protect karne ke liye aur support karne ke liye!<br><br>
+                
+                🌟 Bhagwan kare teri saari wishes poori ho,<br>
+                aur teri life <span class="highlight">happiness se bhari rahe</span> 🎁<br><br>
+                
+                🥰 <span class="highlight">Love you so much meri cute sister!</span><br>
+                Enjoy your special day 🎉✨
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <button class="btn" onclick="createFireworks()">🎆 Fireworks! 🎆</button>
+                <button class="btn" onclick="blowCandles()">🕯️ Candle Bujhao 🕯️</button>
+            </div>
+        </div>
+        
+        <!-- RIGHT SIDE - BIG Photo Circle -->
+        <div class="right-side">
+            <div class="profile-circle">
+                <img src="https://scontent.fbwa1-1.fna.fbcdn.net/v/t39.30808-6/482015378_1785326132257661_7165416910057093178_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&ccb=1-7&_nc_sid=13d280&_nc_ohc=7Sy2igIcc4wQ7kNvwGknRM3&_nc_oc=AdrRWwHYYmeIVVHO4EV5oInUXRHVkP67RAzcLkvC_Uk9sIHJqSkyGDL29EwCUZPnZByZ6HJoYm5mX_qa09-qm_xE&_nc_zt=23&_nc_ht=scontent.fbwa1-1.fna&_nc_gid=P0koPi4A3vY3lIQqAiPdkA&oh=00_Af1m5q2226JrtML7Nq_y77rsjbalq8PDB_ooh7I6ZAXw_A&oe=69F1867C" alt="Prity" class="profile-img">
+            </div>
+            <div class="profile-name">Prity Kushwaha</div>
+        </div>
+    </div>
+
+    <script>
+        // Unlimited Hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = ['💖', '💕', '💗', '💝', '🌸', '✨', '🌟'][Math.floor(Math.random() * 7)];
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.setProperty('--random-x', (Math.random() - 0.5) * 300 + 'px');
+            heart.style.animationDuration = (Math.random() * 4 + 5) + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 9000);
+        }
+        
+        setInterval(createHeart, 150);
+        setInterval(() => {
+            for(let i = 0; i < 8; i++) setTimeout(createHeart, i * 80);
+        }, 2500);
+        
+        // Fireworks
+        function createFireworks() {
+            for(let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const fw = document.createElement('div');
+                    fw.style.cssText = `position:fixed;left:${Math.random()*100}vw;top:${Math.random()*60}vh;font-size:3rem;pointer-events:none;z-index:1000;animation:heartFloat 2s linear forwards`;
+                    fw.innerHTML = ['🎆','🎇','✨','⭐','💥','🌟','🎊'][Math.floor(Math.random()*7)];
+                    document.body.appendChild(fw);
+                    setTimeout(()=>fw.remove(),2500);
+                }, i * 60);
+            }
+        }
+        
+        // Blow Candles
+        function blowCandles() {
+            const cake = document.querySelector('.cake');
+            cake.innerHTML = '🎂💨💨💨✨✨';
+            for(let i = 0; i < 150; i++) {
+                setTimeout(()=>{
+                    const confetti = document.createElement('div');
+                    confetti.style.cssText = `position:fixed;left:${Math.random()*100}vw;top:40vh;font-size:1.8rem;pointer-events:none;z-index:1000;animation:heartFloat 4s linear forwards`;
+                    confetti.innerHTML = ['🎊','🎉','✨','⭐','🎈','🎁','🌈'][Math.floor(Math.random()*7)];
+                    document.body.appendChild(confetti);
+                    setTimeout(()=>confetti.remove(),4500);
+                }, i * 25);
+            }
+            setTimeout(()=>cake.innerHTML='🎂🎂🌟✨',1500);
+        }
+        
+        // Click Sparkles
+        document.addEventListener('click', e=>{
+            if(e.target.tagName!=='BUTTON'){
+                for(let i=0;i<12;i++){
+                    const sparkle=document.createElement('div');
+                    sparkle.innerHTML=['✨','⭐','🌟','💫','🎇'][Math.floor(Math.random()*5)];
+                    sparkle.style.cssText=`position:fixed;left:${e.clientX+(Math.random()-0.5)*120}px;top:${e.clientY+(Math.random()-0.5)*120}px;font-size:${1.8+Math.random()}rem;pointer-events:none;z-index:1000;animation:cakeFloat 1.5s ease-out forwards;color:#ff6b6b`;
+                    document.body.appendChild(sparkle);
+                    setTimeout(()=>sparkle.remove(),1500);
+                }
+            }
+        });
+        
+        window.addEventListener('load', createFireworks);
+    </script>
+</body>
+</html>
